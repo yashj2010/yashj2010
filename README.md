@@ -1,18 +1,16 @@
-# Hi, I’m Yash Jain.
+<h1 align="center">Hi, I’m Yash Jain.</h1>
+<p align="center"><em>IB student · Robotics builder · Aspiring mechanical engineer</em></p>
 
-I’m an IB student interested in mechanical engineering. I like building robots because a few lines of code can reveal a problem with the steering, the sensor placement, or even the shape of the chassis.
+### About me
 
-## On the workbench
+I want to study mechanical engineering. My favorite part of a build is the first time a mechanism moves. A linkage can look perfect in CAD, but holding the printed parts in my hands tells me where it sticks and what I want to change. Competition robotics gave me plenty of practice with that cycle, from designing parts to fabricating them and testing the assembled robot.
 
-**RoboChampions · WRO Future Engineers 2024**  
-Our team built a self-driving model vehicle around an Arduino Uno and a Pixy camera. The repository follows the build from chassis revisions and wiring diagrams to the code that steers the car through a round.
+I also like teaching the things I’ve learned. I’ve run hands-on LEGO robotics workshops and helped beginners make their first CAD assemblies. Explaining how two parts fit together has a way of making me look at my own design again.
 
-<a href="https://github.com/yashj2010/WRO-Future-Engineers-2024_RoboChampions"><img src="https://raw.githubusercontent.com/yashj2010/WRO-Future-Engineers-2024_RoboChampions/main/Vehicle%20Pictures/Front.jpg" width="480" alt="Front view of Team RoboChampions’ autonomous WRO vehicle"></a>
+### Beyond the workshop
 
-[Explore the build](https://github.com/yashj2010/WRO-Future-Engineers-2024_RoboChampions) · [See the CAD iterations](https://github.com/yashj2010/WRO-Future-Engineers-2024_RoboChampions/blob/main/Cad/Iteration%20Manual.pdf) · [Watch a run](https://github.com/yashj2010/WRO-Future-Engineers-2024_RoboChampions/blob/main/Bot%20Videos/Round%201%20Video%201.mp4)
+I play tennis and acoustic guitar, and I like arranging music in MuseScore. At a summer engineering program at Penn, I got to bring music and mechanics together when I helped build a player that presses the keys of a piano with 61 small servos.
 
-## Questions I’m exploring
+---
 
-- **Modular robotics** — How can two robots dock reliably when they approach each other slightly out of alignment?
-- **Thermal energy storage** — How does the shape of a heat exchanger affect how quickly a phase-change material stores and releases heat?
-- **Experimental physics** — What can video tracking tell me about the motion of a Y-shaped pendulum?
+**Looking ahead** &nbsp; I’d like to design robots that can physically connect, change shape, and take on different jobs. I’m especially curious about the small mechanical details that let two pieces line up and lock together.
